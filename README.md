@@ -1,111 +1,128 @@
-\# 👋 Hi, I'm Sujan Bhandari\
-\
-\### 💻 Aspiring Full Stack Developer | AI Enthusiast\
-\
-I'm a passionate developer from Nepal who enjoys building meaningful digital experiences, solving problems, and turning ideas into reality. I'm continuously learning, experimenting with new technologies, and building projects to improve my skills.\
-\- 🔭 \*\*Currently working on:\*\* [Nexus — A Team Operating System for modern organizations.]\(https\://github.com/Sujan-Bhandari07/nexus)\
-\- 🌱 \*\*Currently learning:\*\* System Design, Scalable Backend Architecture, Distributed Systems, and Advanced AI Agent Development\
-\- 📈 \*\*Currently improving:\*\* Microservices Architecture, Database Design & Optimization, and AI/LLM Integration\
-\- 💡 \*\*Interested in:\*\* Full-stack development, microservices, AI-powered applications, and creative web experiences\
-\- 👨‍💻 \*\*My projects:\*\* [Explore my GitHub repositories]\(https\://github.com/Sujan-Bhandari07?tab=repositories)\
-\- 💬 \*\*Ask me about:\*\* React, Next.js, Node.js, Express.js, NestJS, TypeScript, Tailwind CSS, GSAP, React Three Fiber, PostgreSQL, Prisma, MongoDB, Redis, RabbitMQ, GraphQL, Docker, Nx, REST APIs, Microservices, and LLM integration\
-\- 📫 \*\*Reach me at:\*\* [sujanbhandari474@gmail.com]\(mailto:sujanbhandari474@gmail.com)\
-\- ⚡ \*\*Fun fact:\*\* I love turning ideas into code and exploring how AI can shape the future!\
-\---\
-\
-\### 🤝 Connect with Me\
-\
-\<p align="left">\
-&#x20; \<a href="https\://portfolio-syzf.onrender.com">\
-&#x20;   \<img src="https\://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>\
-&#x20; \</a>\
-&#x20; \<a href="https\://github.com/Sujan-Bhandari07">\
-&#x20;   \<img src="https\://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>\
-&#x20; \</a>\
-&#x20; \<a href="mailto:sujanbhandari474@gmail.com">\
-&#x20;   \<img src="https\://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>\
-&#x20; \</a>\
-&#x20; \<a href="https\://www\.linkedin.com/in/sujan-bhandari">\
-&#x20;   \<img src="https\://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>\
-&#x20; \</a>\
-\</p>\
-\
-\---\
-\
-\### 🛠️ Tech Stack\
-\
-\*\*Programming Languages\*\*\
-\
-\<p>\
-&#x20; \<img src="https\://skillicons.dev/icons?i=c,html,css,js,ts" alt="C, HTML, CSS, JavaScript, TypeScript"/>\
-\</p>\
-\
-\*\*Frontend Development\*\*\
-\
-\<p>\
-&#x20; \<img src="https\://skillicons.dev/icons?i=react,nextjs,redux,tailwind,sass,vite" alt="React, Next.js, Redux, Tailwind CSS, Sass, Vite"/>\
-\</p>\
-\
-\*\*Animation & 3D\*\*\
-\
-\<p>\
-&#x20; \<img src="https\://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP"/>\
-&#x20; \<img src="https\://img.shields.io/badge/React_Three_Fiber-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="React Three Fiber"/>\
-\</p>\
-\
-\*\*Backend Development\*\*\
-\
-\<p>\
-&#x20; \<img src="https\://skillicons.dev/icons?i=nodejs,express,nestjs" alt="Node.js, Express.js, NestJS"/>\
-\</p>\
-\
-\*\*Databases & ORM\*\*\
-\
-\<p>\
-&#x20; \<img src="https\://skillicons.dev/icons?i=postgres,mongodb,redis,firebase,prisma" alt="PostgreSQL, MongoDB, Redis, Firebase, Prisma"/>\
-\</p>\
-\
-\*\*API & Communication\*\*\
-\
-\<p>\
-&#x20; \<img src="https\://skillicons.dev/icons?i=graphql" alt="GraphQL"/>\
-&#x20; \<img src="https\://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge" alt="REST APIs"/>\
-&#x20; \<img src="https\://img.shields.io/badge/Microservices-6C3483?style=for-the-badge" alt="Microservices"/>\
-&#x20; \<img src="https\://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ"/>\
-\</p>\
-\
-\*\*AI & Generative AI\*\*\
-\
-\<p>\
-&#x20; \<img src="https\://img.shields.io/badge/AI\_/\_LLM_Integration-412991?style=for-the-badge" alt="AI / LLM Integration"/>\
-\</p>\
-\
-\*\*DevOps & Tools\*\*\
-\
-\<p>\
-&#x20; \<img src="https\://skillicons.dev/icons?i=docker,nginx,git,github,vscode" alt="Docker, Nginx, Git, GitHub, VS Code"/>\
-&#x20; \<img src="https\://img.shields.io/badge/Nx-143055?style=for-the-badge&logo=nx&logoColor=white" alt="Nx"/>\
-&#x20; \<img src="https\://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>\
-\</p>\
-\
-\---\
-\
-\### 📊 GitHub Stats\
-\
-\<p>\
-&#x20; \<img src="https\://github-readme-stats.vercel.app/api?username=Sujan-Bhandari07&show_icons=true&theme=tokyonight&hide_border=true" alt="Sujan's GitHub Stats"/>\
-\</p>\
-\
-\<p>\
-&#x20; \<img src="https\://github-readme-stats.vercel.app/api/top-langs/?username=Sujan-Bhandari07&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>\
-\</p>\
-\
-\<p>\
-&#x20; \<img src="https\://github-readme-streak-stats.herokuapp.com/?user=Sujan-Bhandari07&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>\
-\</p>\
-\
-\<p align="center">\
-&#x20; \<i>Building today. Learning every day. Creating for tomorrow. 🚀\</i>\
-\</p>\
+<!-- Animated header -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Sujan%20Bhandari&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descSize=20&descAlignY=58" alt="Sujan Bhandari header"/>
+</p>
 
-add animation and make it professional
+<!-- Typing animation -->
+<p align="center">
+  <a href="https://github.com/Sujan-Bhandari07">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&height=50&lines=Building+scalable+full+stack+applications;Designing+microservices+%26+distributed+systems;Integrating+LLMs+into+real+products;Turning+ideas+into+production-ready+code" alt="Typing animation"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Location-Nepal-DC143C?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
+  <img src="https://img.shields.io/badge/Open%20to-Collaboration-2EA043?style=flat-square&logo=handshake&logoColor=white" alt="Open to collaboration"/>
+  <img src="https://komarev.com/ghpvc/?username=Sujan-Bhandari07&label=Profile%20Views&color=0A66C2&style=flat-square" alt="Profile views"/>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-syzf.onrender.com"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/sujan-bhandari"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:sujanbhandari474@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/Sujan-Bhandari07?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+</p>
+
+---
+
+## About Me
+
+I'm a developer from Nepal who enjoys building meaningful digital experiences, solving real problems, and turning ideas into working products. I'm continuously learning, experimenting with new technologies, and shipping projects to sharpen my skills.
+
+| | |
+|:--|:--|
+| 🔭 **Currently building** | [**Nexus**](https://github.com/Sujan-Bhandari07/nexus), a Team Operating System for modern organizations |
+| 🌱 **Currently learning** | System Design, Scalable Backend Architecture, Distributed Systems, Advanced AI Agent Development |
+| 📈 **Currently improving** | Microservices Architecture, Database Design & Optimization, AI/LLM Integration |
+| 💡 **Interested in** | Full-stack development, microservices, AI-powered applications, creative web experiences |
+| 📫 **Reach me at** | [sujanbhandari474@gmail.com](mailto:sujanbhandari474@gmail.com) |
+| ⚡ **Fun fact** | I love turning ideas into code and exploring how AI can shape the future |
+
+---
+
+## Tech Stack
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=c,html,css,js,ts&theme=dark" alt="Languages"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,sass,vite&theme=dark" alt="Frontend"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Animation & 3D</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=threejs&theme=dark" alt="Three.js"/>
+      <img src="https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" height="48"/>
+      <img src="https://img.shields.io/badge/React_Three_Fiber-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="React Three Fiber" height="48"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark" alt="Backend"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases & ORM</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase,prisma&theme=dark" alt="Databases"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>APIs & Messaging</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=graphql&theme=dark" alt="GraphQL"/>
+      <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" height="48"/>
+      <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" height="48"/>
+      <img src="https://img.shields.io/badge/Microservices-6C3483?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Microservices" height="48"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI & LLMs</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge&logo=openai&logoColor=white" alt="LLM Integration" height="48"/>
+      <img src="https://img.shields.io/badge/AI_Agents-0F766E?style=for-the-badge&logo=anthropic&logoColor=white" alt="AI Agents" height="48"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>DevOps & Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,nginx,git,github,vscode&theme=dark" alt="DevOps"/>
+      <img src="https://img.shields.io/badge/Nx-143055?style=for-the-badge&logo=nx&logoColor=white" alt="Nx" height="48"/>
+      <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" height="48"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## GitHub Analytics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Sujan-Bhandari07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true" alt="GitHub Stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sujan-Bhandari07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Sujan-Bhandari07&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sujan-Bhandari07&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" alt="Contribution Graph" width="100%"/>
+</p>
+
+---
+
+<!-- Animated footer -->
+<p align="center">
+  <i>Building today. Learning every day. Creating for tomorrow.</i>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer"/>
