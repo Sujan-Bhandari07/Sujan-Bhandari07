@@ -1,19 +1,19 @@
 <!-- Animated header -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Sujan%20Bhandari&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descSize=20&descAlignY=58" alt="Sujan Bhandari header"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Sujan%20Bhandari&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descSize=20&descAlignY=58" alt="Sujan Bhandari header"/>
 </p>
 
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/Sujan-Bhandari07">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&height=50&lines=Building+scalable+full+stack+applications;Designing+microservices+%26+distributed+systems;Integrating+LLMs+into+real+products;Turning+ideas+into+production-ready+code" alt="Typing animation"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&height=50&lines=BCA+Student+%40+Nepathya+College;Building+scalable+full+stack+applications;Designing+microservices+%26+distributed+systems;Integrating+LLMs+into+real+products;Turning+ideas+into+production-ready+code" alt="Typing animation"/>
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Location-Nepal-DC143C?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
+  <img src="https://img.shields.io/badge/BCA%20Student-Nepathya%20College-1F6FEB?style=flat-square&logo=googlescholar&logoColor=white" alt="BCA student at Nepathya College"/>
   <img src="https://img.shields.io/badge/Open%20to-Collaboration-2EA043?style=flat-square&logo=handshake&logoColor=white" alt="Open to collaboration"/>
-  <img src="https://komarev.com/ghpvc/?username=Sujan-Bhandari07&label=Profile%20Views&color=0A66C2&style=flat-square" alt="Profile views"/>
 </p>
 
 <p align="center">
@@ -23,14 +23,17 @@
   <a href="https://github.com/Sujan-Bhandari07?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 </p>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+</p>
 
-## About Me
+## About Me <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px" alt="wave"/>
 
-I'm a developer from Nepal who enjoys building meaningful digital experiences, solving real problems, and turning ideas into working products. I'm continuously learning, experimenting with new technologies, and shipping projects to sharpen my skills.
+I'm a BCA student at Nepathya College and a developer from Nepal who enjoys building meaningful digital experiences, solving real problems, and turning ideas into working products. I'm continuously learning, experimenting with new technologies, and shipping projects to sharpen my skills.
 
 | | |
 |:--|:--|
+| 🎓 **Education** | BCA Student at **Nepathya College** |
 | 🔭 **Currently building** | [**Nexus**](https://github.com/Sujan-Bhandari07/nexus), a Team Operating System for modern organizations |
 | 🌱 **Currently learning** | System Design, Scalable Backend Architecture, Distributed Systems, Advanced AI Agent Development |
 | 📈 **Currently improving** | Microservices Architecture, Database Design & Optimization, AI/LLM Integration |
@@ -38,7 +41,9 @@ I'm a developer from Nepal who enjoys building meaningful digital experiences, s
 | 📫 **Reach me at** | [sujanbhandari474@gmail.com](mailto:sujanbhandari474@gmail.com) |
 | ⚡ **Fun fact** | I love turning ideas into code and exploring how AI can shape the future |
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+</p>
 
 ## Tech Stack
 
@@ -101,7 +106,9 @@ I'm a developer from Nepal who enjoys building meaningful digital experiences, s
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+</p>
 
 ## GitHub Analytics
 
@@ -115,14 +122,20 @@ I'm a developer from Nepal who enjoys building meaningful digital experiences, s
 </p>
 
 <p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Sujan-Bhandari07&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Trophies"/>
+</p>
+
+<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sujan-Bhandari07&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" alt="Contribution Graph" width="100%"/>
 </p>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+</p>
 
 <!-- Animated footer -->
 <p align="center">
-  <i>Building today. Learning every day. Creating for tomorrow.</i>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=00C2FF&center=true&vCenter=true&width=600&height=40&lines=Building+today.+Learning+every+day.+Creating+for+tomorrow.;Thanks+for+stopping+by+%E2%9C%A8" alt="Footer typing animation"/>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" alt="Footer"/>
